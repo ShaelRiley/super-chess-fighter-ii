@@ -2,6 +2,32 @@
 
 Public development log for an experimental chess/fighting-game project by Shael Riley. This repository documents milestones and verification results; it does not distribute a game or any cartridge images, patches, soundtrack files, or proprietary assets.
 
+## v0.37.0-beta36 — December 28, 2026
+
+**Milestone:** Jungle soundtrack and seven-style Shuffle.
+
+- Added 18 Jungle arrangements spanning the 16 fighters, Team and Victory, with tempos from 157–172 BPM.
+- Seven selectable soundtrack styles (Original, Club, Funk, Metal, Psytrance, Noir and Jungle). Shuffle remains the default for new saves.
+- Sound Test now offers eight albums and 130 tracks, with separate effect pages. All 108 prior style uploads were verified unchanged.
+- The 18 new cues played consecutively and returned to the first entry. Verified all seven styles in a consecutive-bout Shuffle run, and one-shot victory playback during a full Jungle match.
+- The game retains persistent piece health, promotion, enhanced dialogue, animated arenas and optional Game Mods.
+
+### Verification
+
+**34/34 named emulator suite jobs passed.** Full controller-driven solo games and rematches, local two-player matches, the historical black-screen and 12% HP regressions, healing, airborne specials, menu transitions, Sound Test controls and music continuity were verified in Snes9x 1.63. A separately extracted source archive rebuilt the private installed image, patch and installer byte for byte. Physical Steam Deck and original SNES testing remain outstanding.
+
+### Artifact fingerprints (SHA-256)
+
+| Artifact | SHA-256 |
+| --- | --- |
+| Private release ZIP | `b25c09de2fd18b26da7d0860116b933dfd0bdb2a7ef618001c0dd23df86d3e1d` |
+| Private BPS patch | `d7fff227d7319c2a56de425f8bfad1ff1b9e3c994ef347904f589342373133ea` |
+| Locally installed image | `3cc35828da11d38323d2b0c6e1ce47cc9d5b8881dad6428048579b435746e50e` |
+
+[Full Beta 36 verification record](docs/releases/v0.37.0-beta36.md)
+
+This remains a closed-beta milestone. No cartridge image, patch, soundtrack file or proprietary game asset is publicly attached.
+
 ## v0.27.0-beta26 — December 27, 2026
 
 **Milestone:** Closed-beta soundtrack refinement and release verification.
