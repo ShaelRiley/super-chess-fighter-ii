@@ -2,6 +2,31 @@
 
 Public development log for an experimental chess/fighting-game project by Shael Riley. This repository documents milestones and verification results; it does not distribute a game or any cartridge images, patches, soundtrack files, or proprietary assets.
 
+## v0.39.0-beta38 — December 30, 2026
+
+**Milestone:** Fight graphics stability and clearer fight introductions.
+
+- Reproduced intermittent fighter tile corruption in Beta 36 and Beta 37. Removed redundant palette transfers to resolve the identified graphics timing failure.
+- Preserved the full-size victory portraits and distinct coronation dialogue introduced in Beta 37.
+- Replaced the round announcement with the chess piece matchup while restoring the original FIGHT announcement on the following beat.
+- Added a curtain reveal for the initial tier selection screen.
+
+### Verification
+
+**Zero missed graphics queue updates across 12,174 live fight frames** in Beta 38. Controller tests covered a full solo match and rematch, seven KOs, two-player mode, the prior black-screen and 12% HP regressions, timeout scoring, board return, HUD carryover and restart. Separate fixtures checked all 36 ordered piece pairings and 16 victory portraits. The packaged private installer reproduced the tested game byte for byte on a clean base copy, matching the independent source rebuild. Physical Steam Deck and original SNES testing remain outstanding.
+
+### Artifact fingerprints (SHA-256)
+
+| Artifact | SHA-256 |
+| --- | --- |
+| Private release ZIP | `4534a2efff747923ce84738df13e2946a470b1656d515dc2772046ae1709034f` |
+| Private BPS patch | `83809571798b04b3e0376148df599942d6513432fa4e21134b7df4d3874d94c6` |
+| Locally installed image | `fb84c13d1f0ef2cc7155dc9beb1e868c046ed6283af5777ceee47c2d564326d0` |
+
+[Full Beta 38 verification record](docs/releases/v0.39.0-beta38.md)
+
+This remains a closed-beta milestone. The public repository contains documentation and fingerprints only.
+
 ## v0.37.0-beta36 — December 28, 2026
 
 **Milestone:** Jungle soundtrack and seven-style Shuffle.
