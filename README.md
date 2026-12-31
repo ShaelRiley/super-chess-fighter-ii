@@ -2,6 +2,30 @@
 
 Public development log for an experimental chess/fighting-game project by Shael Riley. This repository documents milestones and verification results; it does not distribute a game or any cartridge images, patches, soundtrack files, or proprietary assets.
 
+## v0.47.0-beta46 — December 30, 2026
+
+**Milestone** — Air Specials overhaul and Psycho Crusher recovery.
+
+- Character-specific aerial physics and move behavior for eleven fighters, including hover, recoil, lift, traveling combos and a wall rebound.
+- Preserved T. Hawk's native dive and Ryu's native hurricane. Both optional Game Mods retain independent settings.
+- Added phase-specific safeguards against a stalled Psycho Crusher, including when universal Short Charges is active.
+
+### Verification
+
+**16/16 named release checks passed**, including 68 targeted movement scenarios, 36 seeded Bison stress trials (122 Crusher starts without a lock) and eight deliberately induced stalls that recovered to grounded idle. The original intermittent freeze was not reproduced naturally. Cold-boot controller runs covered a solo match and rematch, two local matches, KO and time-over, the black-screen and 12% HP regression routes, and board return. The exact private installer and independent source rebuild matched byte for byte. Physical Steam Deck and original SNES testing remain outstanding.
+
+### Artifact fingerprints (SHA-256)
+
+| Artifact | SHA-256 |
+| --- | --- |
+| Private release ZIP | `9570cb207e83e9848f8818d0c389b9f77b80fa2c32edd68332be70d7695af4f3` |
+| Private BPS patch | `fa591be2a989274a8779dc0483e46b26e8edfc152ef97da587bdcec2231d31b8` |
+| Locally installed image | `912e3c66ccbf59b6ca73350c1b081e322cca69e755f81f91c0893fc97fb485cf` |
+
+[Full Beta 46 verification record](docs/releases/v0.47.0-beta46.md)
+
+This remains a closed-beta milestone. The public repository contains documentation and fingerprints only.
+
 ## v0.39.0-beta38 — December 30, 2026
 
 **Milestone:** Fight graphics stability and clearer fight introductions.
